@@ -7,7 +7,17 @@ const LIMIT = 280;
 const STOCK = /circle back|per my last email|outside the box|synergy|could have been an email/i;
 
 // Pass 1 shortlist (meeting / deadline / colleague / coffee run).
+// Review 2: the boundaries line reads as a stock meme format; five fresh lines, <=120 chars,
+// coworker voice, one specific detail each, no meeting or coffee-machine memes. PICK is the printer.
 const CANDIDATES: string[] = [
+  "Greg's tried to print his resignation six times since March and the printer jams every time; I think it likes him.",
+  "Priya labeled her oat milk 'contains my tears' and it's the only thing in the office fridge nobody's touched in a year.",
+  "I sneezed, muted, forgot, and gave the best four-minute pitch of my career to a grid of nodding thumbnails.",
+  "My manager said 'no rush' on Friday, then reacted with two eyes to my 9:01 Monday 'good morning'.",
+  "Facilities finally fixed the third-floor thermostat, so now we just argue about it in person instead of on Slack.",
+];
+
+const PRE_REVIEW: string[] = [
   // Pass 2: kept for the earned twist (a broken machine reframed as the one coworker who says no);
   // comma added for read-aloud rhythm (criterion 5); no stock meeting phrases.
   "The coffee machine's been 'out of order' for three weeks, and honestly it's the only one here with healthy boundaries.",
