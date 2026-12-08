@@ -8,7 +8,9 @@ const STOCK = /circle back|per my last email|outside the box|synergy|could have 
 
 // Pass 1 shortlist (meeting / deadline / colleague / coffee run).
 const CANDIDATES: string[] = [
-  "The coffee machine's been 'out of order' for three weeks and honestly it's the only one here with healthy boundaries.",
+  // Pass 2: kept for the earned twist (a broken machine reframed as the one coworker who says no);
+  // comma added for read-aloud rhythm (criterion 5); no stock meeting phrases.
+  "The coffee machine's been 'out of order' for three weeks, and honestly it's the only one here with healthy boundaries.",
   "Kevin replied-all 'please remove me from this thread' and he is now the most active person on it.",
   "I've been 'just wrapping something up' since March; at this point it's not a task, it's a lifestyle.",
   "Whoever keeps eating my labeled yogurt: you're clearly the most decisive person on this team and I'd like you to run Q3.",
